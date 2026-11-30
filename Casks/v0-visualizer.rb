@@ -4,10 +4,10 @@
 #   brew tap v0-visualizer/app https://github.com/V0-Visualizer/V0-Visualizer-App
 #   brew install --cask v0-visualizer
 cask "v0-visualizer" do
-  version "0.12.5"
-  sha256 "ead8aab9ed6ced4eb744dfb6b10be2aa3ecd4f8bcbb825bcfce276d1b1fba759"
+  version "0.12.6"
+  sha256 "cac50984f2682e325ebc05d4b47b83c3941a2575218424027b829e3fab62fa3e"
 
-  url "https://github.com/V0-Visualizer/V0-Visualizer-App/releases/download/v#{version}/V0-Visualizer-#{version}-macOS-arm64.dmg",
+  url "https://github.com/V0-Visualizer/V0-Visualizer-App/releases/download/v#{version}/V0-Visualizer-#{version}-macOS-universal.dmg",
       verified: "github.com/V0-Visualizer/V0-Visualizer-App/"
   name "V0 Visualizer"
   desc "Your Last.fm listening, in a window of its own"
@@ -19,7 +19,6 @@ cask "v0-visualizer" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: ">= :big_sur"
 
   app "V0 Visualizer.app"
