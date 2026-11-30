@@ -6,18 +6,18 @@
 
 **Your Last.fm listening, as a profile you want to look at. Now in a window of its own.**
 
-For Windows, macOS and Linux · Free
+For Windows and macOS · Free
 
 <br>
 
-<a href="https://v0visualizer.com/download"><img src="https://img.shields.io/badge/Download-for_Windows%2C_macOS_%26_Linux-ffffff?style=for-the-badge&labelColor=0b0b0c" alt="Download V0 Visualizer" height="36"></a>
+<a href="https://v0visualizer.com/download"><img src="https://img.shields.io/badge/Download-for_Windows_%26_macOS-ffffff?style=for-the-badge&labelColor=0b0b0c" alt="Download V0 Visualizer" height="36"></a>
 
 <br>
 <br>
 
 [![Latest release](https://img.shields.io/github/v/release/V0-Visualizer/V0-Visualizer-App?label=latest&color=10b981&style=flat-square)](https://github.com/V0-Visualizer/V0-Visualizer-App/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/V0-Visualizer/V0-Visualizer-App/total?color=10b981&style=flat-square)](https://github.com/V0-Visualizer/V0-Visualizer-App/releases)
-[![Platforms](https://img.shields.io/badge/Windows%20·%20macOS%20·%20Linux-3f3f46?style=flat-square)](#install)
+[![Platforms](https://img.shields.io/badge/Windows%20·%20macOS-3f3f46?style=flat-square)](#install)
 
 [Website](https://v0visualizer.com) &nbsp;·&nbsp; [What's new](https://github.com/V0-Visualizer/V0-Visualizer-App/releases) &nbsp;·&nbsp; [Support](https://v0visualizer.com/support) &nbsp;·&nbsp; [Privacy](https://v0visualizer.com/privacy)
 
@@ -75,21 +75,15 @@ scoop bucket add v0 https://github.com/V0-Visualizer/V0-Visualizer-App
 scoop install v0/v0-visualizer
 ```
 
-winget is on the way.
-
 </details>
 
 <details>
-<summary><b>macOS 11 or later (Apple silicon)</b></summary>
+<summary><b>macOS 11 or later (Apple silicon and Intel)</b></summary>
 <br>
 
-1. Download **`V0-Visualizer-<version>-macOS-arm64.dmg`** and drag **V0 Visualizer** into Applications.
-2. The first time, **right-click the app and choose Open**: it is not notarized by Apple yet.
-3. If macOS says the app is *damaged*, run this once and open it again:
-
-```sh
-xattr -dr com.apple.quarantine "/Applications/V0 Visualizer.app"
-```
+1. Download **`V0-Visualizer-<version>-macOS-universal.dmg`** and drag **V0 Visualizer** into Applications.
+2. Open it from Applications. The app is signed and notarized by Apple, so macOS opens it without a warning, and from there it can update itself.
+3. Sign in. The app opens your browser and comes back on its own.
 
 Or with [Homebrew](https://brew.sh):
 
@@ -98,15 +92,17 @@ brew tap v0-visualizer/app https://github.com/V0-Visualizer/V0-Visualizer-App
 brew install --cask v0-visualizer
 ```
 
-Intel Macs are not supported yet; V0 works in your browser there.
+One download runs on every Mac, Apple silicon and Intel alike (Intel since version 0.12.6). If an old copy says it *could not be verified* or is *damaged*, download the app again.
 
 </details>
 
 <details>
-<summary><b>Linux (x86_64)</b></summary>
+<summary><b>Linux (x86_64): last version 0.12.4</b></summary>
 <br>
 
-**AppImage**, which updates itself:
+Linux builds stopped at version 0.12.4. It keeps working, but it no longer updates. Its files are on the [0.12.4 release](https://github.com/V0-Visualizer/V0-Visualizer-App/releases/tag/v0.12.4).
+
+**AppImage:**
 
 ```sh
 chmod +x V0-Visualizer-*-linux-x86_64.AppImage
@@ -127,7 +123,7 @@ If the AppImage does not start on Ubuntu 24.04 or later, install `libfuse2t64` f
 <summary><b>Phones</b></summary>
 <br>
 
-Apps for Android and iPhone are coming. Until then, all of V0 works in your phone's browser at [v0visualizer.com](https://v0visualizer.com).
+There is no phone app: all of V0 works in your phone's browser at [v0visualizer.com](https://v0visualizer.com). Add it to your home screen and it opens like an app.
 
 </details>
 
@@ -147,7 +143,7 @@ The app checks for a new version in the background and installs it when you rest
 <summary><b>About this repository</b></summary>
 <br>
 
-This repository is where the app is published: its releases, the update feed installed apps read, the Homebrew cask (`Casks/`) and the Scoop manifest (`bucket/`). They are updated automatically with every release; the `.sig`, `latest.json`, `latest.yml` and `.app.tar.gz` files on a release are for the updater, not for you to download. The app's source is not public.
+This repository is where the app is published: its releases, the update feed installed apps read, the Homebrew cask (`Casks/`) and the Scoop manifest (`bucket/`). They are updated automatically with every release; the `.sig`, `latest.yml` and `.app.tar.gz` files on a release are for the updater, not for you to download. The app's source is not public.
 
 V0 Visualizer is free to use under the [Terms of Use](https://v0visualizer.com/terms). It is not affiliated with Last.fm, Spotify or Discord.
 
@@ -164,9 +160,9 @@ V0 Visualizer is free to use under the [Terms of Use](https://v0visualizer.com/t
 **İndir:** [v0visualizer.com/download](https://v0visualizer.com/download) bilgisayarına uygun dosyayı seçer. Tüm dosyalar [son sürümde](https://github.com/V0-Visualizer/V0-Visualizer-App/releases/latest).
 
 - **Windows:** en kolayı [Microsoft Store](https://apps.microsoft.com/detail/9PMLZ8DF1M17). Yükleyiciyi kullanırsan ve SmartScreen "Windows bilgisayarınızı korudu" derse **Ek bilgi**, ardından **Yine de çalıştır**'ı seç.
-- **macOS:** uygulamayı Applications'a sürükle, ilk açılışta sağ tıklayıp **Aç**'ı seç.
-- **Linux:** AppImage'ı `chmod +x` ile çalıştırılabilir yap ya da `.deb`'i `sudo apt install` ile kur.
-- **Telefon:** Android ve iPhone uygulamaları yolda; o zamana kadar V0 telefonunun tarayıcısında çalışır.
+- **macOS (Apple silicon ve Intel):** uygulamayı Applications'a sürükle ve aç. Apple tarafından imzalı ve onaylı (notarized), uyarı çıkmaz.
+- **Linux:** son sürüm 0.12.4; çalışmaya devam eder ama artık güncellenmez. AppImage'ı `chmod +x` ile çalıştırılabilir yap ya da `.deb`'i `sudo apt install` ile kur.
+- **Telefon:** ayrı bir uygulama yok; V0 telefonunun tarayıcısında çalışır, ana ekrana ekleyebilirsin.
 
 Ücretsiz bir Last.fm hesabı gerekir. Uygulama kendini günceller; her güncelleme kurulmadan önce doğrulanır. Destek: [v0visualizer.com/support](https://v0visualizer.com/support)
 
