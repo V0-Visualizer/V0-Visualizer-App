@@ -4,8 +4,8 @@
 #   brew tap v0-visualizer/app https://github.com/V0-Visualizer/V0-Visualizer-App
 #   brew install --cask v0-visualizer
 cask "v0-visualizer" do
-  version "0.12.4"
-  sha256 "cc362da422977f7dd22cacfe77dfa83c44f2ce987d606ac5dc674b0335d52cdf"
+  version "0.12.5"
+  sha256 "ead8aab9ed6ced4eb744dfb6b10be2aa3ecd4f8bcbb825bcfce276d1b1fba759"
 
   url "https://github.com/V0-Visualizer/V0-Visualizer-App/releases/download/v#{version}/V0-Visualizer-#{version}-macOS-arm64.dmg",
       verified: "github.com/V0-Visualizer/V0-Visualizer-App/"
@@ -23,12 +23,6 @@ cask "v0-visualizer" do
   depends_on macos: ">= :big_sur"
 
   app "V0 Visualizer.app"
-
-  # Ad-hoc signed, not notarized yet: without this, the first open asks for Open Anyway in System Settings.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/V0 Visualizer.app"]
-  end
 
   zap trash: [
     "~/Library/Application Support/com.v0visualizer.desktop",
