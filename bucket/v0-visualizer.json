@@ -1,5 +1,5 @@
 {
-    "version": "0.12.6",
+    "version": "0.12.7",
     "description": "Your Last.fm listening, in a window of its own.",
     "homepage": "https://v0visualizer.com",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "V0 Visualizer updates itself; `scoop update` is not needed for new versions.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/V0-Visualizer/V0-Visualizer-App/releases/download/v0.12.6/V0-Visualizer-Setup-0.12.6.exe#/setup.exe",
-            "hash": "50fd587090abc88b80603ead7d08bee9c2e179b48821fa0c7dacaea6664728fe"
+            "url": "https://github.com/V0-Visualizer/V0-Visualizer-App/releases/download/v0.12.7/V0-Visualizer-Setup-0.12.7.exe#/setup.exe",
+            "hash": "fc0c5e35051e7c20fde8c8033b6c2c1b21fa5c1f81ad9c22f1dde724da6621a6"
         }
     },
     "installer": {
