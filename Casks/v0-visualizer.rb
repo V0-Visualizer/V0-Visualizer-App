@@ -4,8 +4,8 @@
 #   brew tap v0-visualizer/app https://github.com/V0-Visualizer/V0-Visualizer-App
 #   brew install --cask v0-visualizer
 cask "v0-visualizer" do
-  version "0.12.9"
-  sha256 "59fb80834855e31d63191745ef223cb255d23fe0b3f0d6e33246d01f26eebdd5"
+  version "0.12.10"
+  sha256 "26c8c6ef26bbf9f30b94484ddd585ea193152d05c09979c3ea65073407c3df7a"
 
   url "https://github.com/V0-Visualizer/V0-Visualizer-App/releases/download/v#{version}/V0-Visualizer-#{version}-macOS-universal.dmg",
       verified: "github.com/V0-Visualizer/V0-Visualizer-App/"
