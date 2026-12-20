@@ -52,7 +52,7 @@ It can also start with your computer and wait in the tray. You need a free [Last
 
 ## Install
 
-The easiest way is **[v0visualizer.com/download](https://v0visualizer.com/download)**: it picks the right file for your computer. Every file is also on the **[latest release](https://github.com/V0-Visualizer/V0-Visualizer-App/releases/latest)**.
+**[v0visualizer.com/download](https://v0visualizer.com/download)** takes you to the Microsoft Store on Windows or the signed disk image on macOS.
 
 <details open>
 <summary><b>Windows 10 and 11</b></summary>
@@ -60,20 +60,9 @@ The easiest way is **[v0visualizer.com/download](https://v0visualizer.com/downlo
 
 <a href="https://apps.microsoft.com/detail/9PMLZ8DF1M17"><img src="https://img.shields.io/badge/Get_it_from-Microsoft_Store-0078d4?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=0b0b0c" alt="Get it from the Microsoft Store" height="32"></a>
 
-The simplest way on Windows: install it from the **[Microsoft Store](https://apps.microsoft.com/detail/9PMLZ8DF1M17)**, and the Store keeps it up to date.
+On Windows, install and update V0 Visualizer only through the **[Microsoft Store](https://apps.microsoft.com/detail/9PMLZ8DF1M17)**.
 
-Or use the installer:
-
-1. Download and run **`V0-Visualizer-Setup-<version>.exe`**.
-2. If Windows says *Windows protected your PC*, choose **More info**, then **Run anyway**. The installer is not code-signed yet; the app itself checks every update before it installs it. The Store version does not show this warning.
-3. Sign in. The app opens your browser and comes back on its own.
-
-Prefer a package manager? With [Scoop](https://scoop.sh):
-
-```powershell
-scoop bucket add v0 https://github.com/V0-Visualizer/V0-Visualizer-App
-scoop install v0/v0-visualizer
-```
+The standalone installer and Scoop are retired. An existing copy won't switch automatically. Install the Store app, sign in and check your local settings before uninstalling the old copy.
 
 </details>
 
@@ -97,25 +86,10 @@ One download runs on every Mac, Apple silicon and Intel alike (Intel since versi
 </details>
 
 <details>
-<summary><b>Linux (x86_64): last version 0.12.4</b></summary>
+<summary><b>Linux</b></summary>
 <br>
 
-Linux builds stopped at version 0.12.4. It keeps working, but it no longer updates. Its files are on the [0.12.4 release](https://github.com/V0-Visualizer/V0-Visualizer-App/releases/tag/v0.12.4).
-
-**AppImage:**
-
-```sh
-chmod +x V0-Visualizer-*-linux-x86_64.AppImage
-./V0-Visualizer-*-linux-x86_64.AppImage
-```
-
-**Debian, Ubuntu and their relatives:**
-
-```sh
-sudo apt install ./V0-Visualizer-*-linux-amd64.deb
-```
-
-If the AppImage does not start on Ubuntu 24.04 or later, install `libfuse2t64` first. A blank window on some graphics drivers is fixed by starting it with `WEBKIT_DISABLE_DMABUF_RENDERER=1`.
+There is no supported Linux installer. Use V0 at [v0visualizer.com](https://v0visualizer.com) in your browser.
 
 </details>
 
@@ -129,7 +103,7 @@ There is no phone app: all of V0 works in your phone's browser at [v0visualizer.
 
 ## Updates
 
-The app checks for a new version in the background and installs it when you restart. It only installs an update whose signature matches the key it ships with. What changed in each version is on its [release page](https://github.com/V0-Visualizer/V0-Visualizer-App/releases).
+Microsoft Store keeps the Windows app up to date. On macOS, the app checks for signed updates and installs them when you restart. What changed in each version is on its [release page](https://github.com/V0-Visualizer/V0-Visualizer-App/releases).
 
 ## Help
 
@@ -143,7 +117,7 @@ The app checks for a new version in the background and installs it when you rest
 <summary><b>About this repository</b></summary>
 <br>
 
-This repository is where the app is published: its releases, the update feed installed apps read, the Homebrew cask (`Casks/`) and the Scoop manifest (`bucket/`). They are updated automatically with every release; the `.sig`, `latest.yml` and `.app.tar.gz` files on a release are for the updater, not for you to download. The app's source is not public.
+This repository hosts the signed macOS DMG, the macOS update feed and the Homebrew cask (`Casks/`). The `.sig` and `.app.tar.gz` files are used for macOS updates, not first installs. Older releases are kept for reference. The app's source is not public.
 
 V0 Visualizer is free to use under the [Terms of Use](https://v0visualizer.com/terms). It is not affiliated with Last.fm, Spotify or Discord.
 
@@ -157,13 +131,13 @@ V0 Visualizer is free to use under the [Terms of Use](https://v0visualizer.com/t
 
 **V0 Visualizer App**, Last.fm dinleme geçmişini bakmak isteyeceğin bir profile dönüştürür: en çok dinlediğin sanatçılar, albümler ve şarkılar, zevkinin zaman içinde nasıl değiştiği ve takip ettiklerinin ne dinlediği. Uygulama V0'ın tamamını kendi penceresinde açar; mini oynatıcı, kendi penceresinde V0Rooms, bildirimler, Discord durumu, klavye kısayolları ve kendiliğinden güncelleme ekler.
 
-**İndir:** [v0visualizer.com/download](https://v0visualizer.com/download) bilgisayarına uygun dosyayı seçer. Tüm dosyalar [son sürümde](https://github.com/V0-Visualizer/V0-Visualizer-App/releases/latest).
+**İndir:** [v0visualizer.com/download](https://v0visualizer.com/download) Windows’ta Microsoft Store’a, macOS’ta imzalı DMG’ye yönlendirir.
 
-- **Windows:** en kolayı [Microsoft Store](https://apps.microsoft.com/detail/9PMLZ8DF1M17). Yükleyiciyi kullanırsan ve SmartScreen "Windows bilgisayarınızı korudu" derse **Ek bilgi**, ardından **Yine de çalıştır**'ı seç.
+- **Windows:** yalnızca [Microsoft Store](https://apps.microsoft.com/detail/9PMLZ8DF1M17) üzerinden kurulur ve güncellenir. Eski EXE ve Scoop kurulumları Store sürümüne otomatik geçmez.
 - **macOS (Apple silicon ve Intel):** uygulamayı Applications'a sürükle ve aç. Apple tarafından imzalı ve onaylı (notarized), uyarı çıkmaz.
-- **Linux:** son sürüm 0.12.4; çalışmaya devam eder ama artık güncellenmez. AppImage'ı `chmod +x` ile çalıştırılabilir yap ya da `.deb`'i `sudo apt install` ile kur.
+- **Linux:** desteklenen bir yükleyici yok. V0’ı [tarayıcıda](https://v0visualizer.com) kullanabilirsin.
 - **Telefon:** ayrı bir uygulama yok; V0 telefonunun tarayıcısında çalışır, ana ekrana ekleyebilirsin.
 
-Ücretsiz bir Last.fm hesabı gerekir. Uygulama kendini günceller; her güncelleme kurulmadan önce doğrulanır. Destek: [v0visualizer.com/support](https://v0visualizer.com/support)
+Ücretsiz bir Last.fm hesabı gerekir. Windows güncellemelerini Store yönetir; macOS uygulaması imzalı güncellemeleri kendisi alır. Destek: [v0visualizer.com/support](https://v0visualizer.com/support)
 
 </details>
